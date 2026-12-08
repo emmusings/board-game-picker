@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Find a board game that fits your group, mood, and schedule.">
     <title>Board Game Picker</title>
-    <link rel="stylesheet" href="./styles.css?rev=original-tiles">
-    <script type="module" src="./app.js?rev=original-tiles"></script>
+    <link rel="stylesheet" href="./styles.css?rev=gold-palette">
+    <script type="module" src="./app.js?rev=gold-palette"></script>
   </head>
   <body>
     <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -43,7 +43,7 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow">Game night, sorted</p>
-          <h1 id="hero-title">What should<br><em>we play?</em></h1>
+          <h1 id="hero-title">What should<br><span>we play?</span></h1>
           <p class="hero-description">Find a game that fits your group, your mood, and the time you have.</p>
         </div>
         <svg class="hero-art" viewBox="0 0 510 330" fill="none" aria-hidden="true">
@@ -63,14 +63,14 @@
             <path d="M25 113h36V81h34V48h37V29h23" stroke="#f6e5bc" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M25 113h36V81h34V48h37V29h23" stroke="#b88956" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 8"/>
             <circle cx="61" cy="81" r="10" fill="#477663" stroke="#f1dcae" stroke-width="2"/>
-            <circle cx="132" cy="48" r="10" fill="#d47750" stroke="#f1dcae" stroke-width="2"/>
+            <circle cx="132" cy="48" r="10" class="hero-gold" stroke="#b88956" stroke-width="2"/>
             <path d="M112 110l13-13 13 13-13 13zM143 110l10-10 10 10-10 10z" fill="#ccaa72"/>
           </g>
           <g transform="translate(350 98) rotate(18 36 36)">
             <rect x="3" y="7" width="72" height="72" rx="17" fill="#112e27"/>
-            <rect width="72" height="72" rx="17" fill="#ed9770"/>
-            <rect x="5" y="5" width="62" height="62" rx="13" stroke="#a65038" stroke-opacity=".65"/>
-            <g fill="#73351f">
+            <rect width="72" height="72" rx="17" class="hero-gold"/>
+            <rect x="5" y="5" width="62" height="62" rx="13" stroke="#b88956"/>
+            <g fill="var(--forest)">
               <circle cx="20" cy="20" r="4"/><circle cx="52" cy="20" r="4"/>
               <circle cx="36" cy="36" r="4"/>
               <circle cx="20" cy="52" r="4"/><circle cx="52" cy="52" r="4"/>

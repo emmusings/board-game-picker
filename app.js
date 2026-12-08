@@ -1,4 +1,4 @@
-import { createGameTile, gameTiles } from "./game-tiles.js";
+import { createGameTile, gameTiles } from "./game-tiles.js?rev=gold-palette";
 
 const form = document.querySelector("#filters");
 const controls = document.querySelector("#filter-controls");
