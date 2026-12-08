@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Four New Tiles | Board Game Picker</title>
+    <link rel="stylesheet" href="../styles.css?rev=original-tiles">
+    <style>
+      main { padding-block: 32px; }
+      a { color: var(--forest); }
+      h1 { margin-block: 24px 8px; }
+      p { color: var(--muted); margin-bottom: 24px; }
+      .game-info h2 { font-size: 1.05rem; margin: 0; }
+    </style>
+    <script type="module">
+      import { createGameTile, gameTiles } from "../game-tiles.js";
+
+      for (const card of document.querySelectorAll(".game-card")) {
+        card.querySelector("img").src = createGameTile(gameTiles.get(card.querySelector("h2").textContent));
+      }
+    </script>
+  </head>
+  <body>
+    <main class="page-width">
+      <a href="../">Back to Board Game Picker</a>
+      <h1>Four new game tiles</h1>
+      <p>Original illustrations only. The game name stays on the card, not in the artwork.</p>
+      <ul class="game-grid">
+        <li class="game-card">
+          <div class="game-cover"><img alt="Castle with a flag"></div>
+          <div class="game-info"><h2>The Castles of Burgundy</h2></div>
+        </li>
+        <li class="game-card">
+          <div class="game-cover"><img alt="Walled town and roads on a landscape tile"></div>
+          <div class="game-info"><h2>Carcassonne</h2></div>
+        </li>
+        <li class="game-card">
+          <div class="game-cover"><img alt="Market stall with a striped awning"></div>
+          <div class="game-info"><h2>Jaipur</h2></div>
+        </li>
+        <li class="game-card">
+          <div class="game-cover"><img alt="Three faceted gems"></div>
+          <div class="game-info"><h2>Splendor Duel</h2></div>
+        </li>
+      </ul>
+    </main>
+  </body>
+</html>

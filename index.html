@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find a board game that fits your group, mood, and schedule.">
+    <title>Board Game Picker</title>
+    <link rel="stylesheet" href="./styles.css?rev=original-tiles">
+    <script type="module" src="./app.js?rev=original-tiles"></script>
+  </head>
+  <body>
+    <svg class="symbol-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="dice-icon" viewBox="0 0 24 24">
+        <rect x="3.5" y="3.5" width="17" height="17" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/>
+        <circle cx="8" cy="8" r="1.2" fill="currentColor"/>
+        <circle cx="12" cy="12" r="1.2" fill="currentColor"/>
+        <circle cx="16" cy="16" r="1.2" fill="currentColor"/>
+      </symbol>
+      <symbol id="players-icon" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <circle cx="9" cy="8" r="3"/>
+          <path d="M3 19v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1M16 5.2a3 3 0 0 1 0 5.6M17 13.2a5 5 0 0 1 4 4.8v1"/>
+        </g>
+      </symbol>
+      <symbol id="clock-icon" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="8.5"/>
+          <path d="M12 7.5V12l3 2"/>
+        </g>
+      </symbol>
+    </svg>
+
+    <header class="site-header">
+      <div class="page-width header-inner">
+        <div class="wordmark">
+          <span class="brand-icon"><svg aria-hidden="true"><use href="#dice-icon"/></svg></span>
+          Board Game Picker
+        </div>
+      </div>
+    </header>
+
+    <main class="page-width">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Game night, sorted</p>
+          <h1 id="hero-title">What should<br><em>we play?</em></h1>
+          <p class="hero-description">Find a game that fits your group, your mood, and the time you have.</p>
+        </div>
+        <svg class="hero-art" viewBox="0 0 510 330" fill="none" aria-hidden="true">
+          <defs>
+            <pattern id="table-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+              <path d="M26 0H0v26" stroke="#a9c7ab" stroke-opacity=".16"/>
+            </pattern>
+          </defs>
+          <path d="M104 10h406v320H0Z" fill="url(#table-grid)"/>
+          <circle cx="305" cy="164" r="136" stroke="#a9c7ab" stroke-opacity=".25" stroke-dasharray="4 8"/>
+          <circle cx="305" cy="164" r="111" fill="#285344" stroke="#69927a"/>
+          <g transform="translate(161 86) rotate(-13 89 74)">
+            <rect x="4" y="8" width="184" height="152" rx="13" fill="#112e27"/>
+            <rect width="184" height="152" rx="13" fill="#e5c997"/>
+            <rect x="8" y="8" width="168" height="136" rx="7" fill="#f1dcae" stroke="#b88956"/>
+            <path d="M25 113h36V81h34V48h37V29h23" stroke="#b88956" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M25 113h36V81h34V48h37V29h23" stroke="#f6e5bc" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M25 113h36V81h34V48h37V29h23" stroke="#b88956" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 8"/>
+            <circle cx="61" cy="81" r="10" fill="#477663" stroke="#f1dcae" stroke-width="2"/>
+            <circle cx="132" cy="48" r="10" fill="#d47750" stroke="#f1dcae" stroke-width="2"/>
+            <path d="M112 110l13-13 13 13-13 13zM143 110l10-10 10 10-10 10z" fill="#ccaa72"/>
+          </g>
+          <g transform="translate(350 98) rotate(18 36 36)">
+            <rect x="3" y="7" width="72" height="72" rx="17" fill="#112e27"/>
+            <rect width="72" height="72" rx="17" fill="#ed9770"/>
+            <rect x="5" y="5" width="62" height="62" rx="13" stroke="#a65038" stroke-opacity=".65"/>
+            <g fill="#73351f">
+              <circle cx="20" cy="20" r="4"/><circle cx="52" cy="20" r="4"/>
+              <circle cx="36" cy="36" r="4"/>
+              <circle cx="20" cy="52" r="4"/><circle cx="52" cy="52" r="4"/>
+            </g>
+          </g>
+          <g transform="translate(342 193) rotate(12 39 40)">
+            <rect x="6" y="9" width="64" height="88" rx="8" fill="#112e27"/>
+            <rect width="64" height="88" rx="8" fill="#a7bc92"/>
+            <rect x="6" y="6" width="52" height="76" rx="4" stroke="#4a6754"/>
+            <path d="M32 20c3 13 10 20 22 24-12 4-19 11-22 24-3-13-10-20-22-24 12-4 19-11 22-24Z" fill="#3b624e"/>
+            <circle cx="32" cy="44" r="6" fill="#e6d6ad"/>
+          </g>
+          <g transform="translate(135 225) rotate(-12 30 31)">
+            <path d="M31 6c8 0 10 8 8 16l12 7c5 3 6 9 3 11-3 2-9 0-14-1l7 16c1 3-1 6-4 6h-8l-4-12-4 12h-8c-3 0-5-3-4-6l7-16c-5 1-11 3-14 1-3-2-2-8 3-11l12-7c-2-8 0-16 8-16Z" fill="#112e27" transform="translate(2 5)"/>
+            <path d="M31 6c8 0 10 8 8 16l12 7c5 3 6 9 3 11-3 2-9 0-14-1l7 16c1 3-1 6-4 6h-8l-4-12-4 12h-8c-3 0-5-3-4-6l7-16c-5 1-11 3-14 1-3-2-2-8 3-11l12-7c-2-8 0-16 8-16Z" fill="#eac181"/>
+          </g>
+          <path d="M166 62v22m-11-11h22M436 214v26m-13-13h26M439 60v14m-7-7h14" stroke="#e6bc7e" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </section>
+
+      <form class="filters" id="filters" aria-labelledby="filters-title">
+        <h2 id="filters-title">Set the table</h2>
+        <fieldset id="filter-controls" disabled>
+          <fieldset class="mood-options">
+            <legend>Mood</legend>
+            <div class="pill-list">
+              <label><input type="checkbox" name="mood" value="quick-filler"><span>Quick filler</span></label>
+              <label><input type="checkbox" name="mood" value="strategy"><span>Strategy</span></label>
+              <label><input type="checkbox" name="mood" value="cutthroat"><span>Cutthroat competitive</span></label>
+            </div>
+          </fieldset>
+          <div class="filter-row">
+            <label class="select-field" for="players">
+              Number of players
+              <select id="players" name="players"><option value="" selected>Any</option></select>
+            </label>
+            <fieldset class="experience-options">
+              <legend>Playing experience</legend>
+              <div class="pill-list">
+                <label><input type="checkbox" name="experience" value="new"><span>New to gaming</span></label>
+                <label><input type="checkbox" name="experience" value="regulars"><span>Regulars</span></label>
+                <label><input type="checkbox" name="experience" value="family"><span>Family</span></label>
+              </div>
+            </fieldset>
+            <label class="select-field" for="playing-time">
+              Playing time
+              <select id="playing-time" name="playing-time">
+                <option value="" selected>Any</option>
+                <option value="short">&lt; 30 min</option>
+                <option value="medium">30 - 60 min</option>
+                <option value="long">1+ hour</option>
+              </select>
+            </label>
+            <button class="pick-button" id="pick-game" type="submit">Pick us a game</button>
+          </div>
+        </fieldset>
+      </form>
+
+      <section class="shelf" aria-labelledby="shelf-title">
+        <div class="section-heading shelf-heading">
+          <h2 id="shelf-title">On the shelf</h2>
+          <p class="match-count" id="match-count" role="status"></p>
+        </div>
+        <p class="sr-only" id="pick-announcement" role="status"></p>
+        <div class="notice" id="catalog-notice" role="status">Loading the game shelf...</div>
+        <ul class="game-grid" id="game-grid"></ul>
+        <noscript><p class="notice">Turn on JavaScript to use the game picker.</p></noscript>
+      </section>
+    </main>
+
+    <template id="game-template">
+      <li class="game-card">
+        <div class="game-cover">
+          <img alt="" loading="lazy" decoding="async">
+          <span class="image-unavailable" hidden>Image unavailable</span>
+          <span class="pick-badge" hidden>Tonight's pick</span>
+        </div>
+        <div class="game-info">
+          <h3></h3>
+          <div class="game-stats">
+            <span><svg aria-hidden="true"><use href="#players-icon"/></svg><span class="game-players"></span></span>
+            <span><svg aria-hidden="true"><use href="#clock-icon"/></svg><span class="game-time"></span></span>
+          </div>
+          <div class="game-tags">
+            <span class="game-weight"></span>
+            <span class="game-mechanic"></span>
+          </div>
+        </div>
+      </li>
+    </template>
+  </body>
+</html>
