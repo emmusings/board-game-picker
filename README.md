@@ -26,7 +26,7 @@ Setup and cleanup values are planning estimates based on the games' setup instru
 
 ## Artwork
 
-All 14 games use original, text-free illustrations. Game names appear on the cards, not in the artwork. See the [four new tiles](./review/index.html) for a closer look.
+All 14 games use original, text-free illustrations in the same gold and forest green as the hero. Game names appear on the cards, not in the artwork. See the [four new tiles](./review/index.html) for a closer look.
 
 ## Publish
 

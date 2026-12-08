@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Four New Tiles | Board Game Picker</title>
-    <link rel="stylesheet" href="../styles.css?rev=original-tiles">
+    <link rel="stylesheet" href="../styles.css?rev=gold-palette">
     <style>
       main { padding-block: 32px; }
       a { color: var(--forest); }
@@ -13,7 +13,7 @@
       .game-info h2 { font-size: 1.05rem; margin: 0; }
     </style>
     <script type="module">
-      import { createGameTile, gameTiles } from "../game-tiles.js";
+      import { createGameTile, gameTiles } from "../game-tiles.js?rev=gold-palette";
 
       for (const card of document.querySelectorAll(".game-card")) {
         card.querySelector("img").src = createGameTile(gameTiles.get(card.querySelector("h2").textContent));

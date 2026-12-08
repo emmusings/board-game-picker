@@ -7,6 +7,7 @@
   --line: #d6e2d5;
   --control-border: #748278;
   --forest: #183d32;
+  --gold: #efce9a;
   --keyboard-focus: #1467e0;
   --round: 20px;
   background: var(--surface);
@@ -103,7 +104,8 @@ h1, h2, h3, p { margin-top: 0; }
   letter-spacing: -.055em;
 }
 
-.hero h1 em { color: #efce9a; }
+.hero h1 span { color: var(--gold); }
+.hero-gold { fill: var(--gold); }
 
 .hero-description {
   max-width: 31ch;
