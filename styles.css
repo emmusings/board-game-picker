@@ -8,6 +8,8 @@
   --control-border: #748278;
   --forest: #183d32;
   --gold: #efce9a;
+  --complexity-light: #e7efe4;
+  --complexity-medium: #f8ead5;
   --keyboard-focus: #1467e0;
   --round: 20px;
   background: var(--surface);
@@ -394,9 +396,9 @@ select:focus-visible {
   font-weight: 600;
 }
 
-.game-tags .game-weight { background: #e7efe4; color: #2e5542; }
+.game-tags .game-weight { background: var(--complexity-light); color: #2e5542; }
 .game-tags .game-weight[data-complexity="Medium"] {
-  background: color-mix(in srgb, var(--gold) 42%, var(--surface));
+  background: var(--complexity-medium);
   color: #62471f;
 }
 

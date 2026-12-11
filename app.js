@@ -1,4 +1,4 @@
-import { createGameTile, gameTiles } from "./game-tiles.js?rev=gold-palette";
+import { createGameTile, gameTiles } from "./game-tiles.js?rev=complexity-tiles";
 
 const form = document.querySelector("#filters");
 const controls = document.querySelector("#filter-controls");
@@ -85,7 +85,7 @@ function createCard(game) {
     image.hidden = true;
     card.querySelector(".image-unavailable").hidden = false;
   }, { once: true });
-  image.src = createGameTile(gameTiles.get(game.title));
+  image.src = createGameTile(game);
   card.querySelector("h3").textContent = game.title;
   const players = game.minPlayers === game.maxPlayers ?
     game.minPlayers : `${game.minPlayers}\u2013${game.maxPlayers}`;

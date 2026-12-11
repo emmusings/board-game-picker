@@ -1,6 +1,10 @@
 const theme = getComputedStyle(document.documentElement);
-const paper = theme.getPropertyValue("--gold").trim();
 const ink = theme.getPropertyValue("--forest").trim();
+const paperColors = new Map([
+  ["Light", theme.getPropertyValue("--complexity-light").trim()],
+  ["Medium", theme.getPropertyValue("--complexity-medium").trim()],
+  ["Heavy", theme.getPropertyValue("--gold").trim()],
+]);
 
 export const gameTiles = new Map([
   ["Wingspan Asia", {
@@ -66,7 +70,11 @@ export const gameTiles = new Map([
   }],
 ]);
 
-export function createGameTile({ motif }) {
+export function createGameTile({ title, complexity }) {
+  const tile = gameTiles.get(title);
+  const paper = paperColors.get(complexity);
+  if (!tile || !paper) throw new Error(`Missing artwork or complexity color for ${title}`);
+  const { motif } = tile;
   const image = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" style="--paper:${paper};color:${ink}">
     <rect width="144" height="144" rx="9" fill="${paper}"/>
     <rect x="5" y="5" width="134" height="134" rx="5" fill="none" stroke="currentColor" stroke-opacity=".32"/>
