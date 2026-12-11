@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Four New Tiles | Board Game Picker</title>
-    <link rel="stylesheet" href="../styles.css?rev=complexity-tiles">
+    <link rel="stylesheet" href="../styles.css?rev=complexity-panels">
     <style>
       main { padding-block: 32px; }
       a { color: var(--forest); }
@@ -23,6 +23,7 @@
           const title = card.querySelector("h2").textContent;
           const game = games.get(title);
           if (!game) throw new Error(`Missing catalog entry for ${title}`);
+          card.dataset.complexity = game.complexity;
           card.querySelector("img").src = createGameTile(game);
         }
       } catch (error) {

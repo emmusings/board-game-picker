@@ -338,6 +338,10 @@ select:focus-visible {
   background: var(--cover-bg);
 }
 
+.game-card[data-complexity="Medium"] .game-cover {
+  background: color-mix(in srgb, var(--complexity-medium) 50%, var(--surface));
+}
+
 .game-cover img {
   width: 100%;
   height: 100%;
@@ -397,7 +401,7 @@ select:focus-visible {
 }
 
 .game-tags .game-weight { background: var(--complexity-light); color: #2e5542; }
-.game-tags .game-weight[data-complexity="Medium"] {
+.game-card[data-complexity="Medium"] .game-weight {
   background: var(--complexity-medium);
   color: #62471f;
 }

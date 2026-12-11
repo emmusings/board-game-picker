@@ -79,6 +79,7 @@ function matchesPlayingTime(game, range) {
 
 function createCard(game) {
   const card = template.content.firstElementChild.cloneNode(true);
+  card.dataset.complexity = game.complexity;
   const image = card.querySelector("img");
   image.addEventListener("error", () => {
     console.warn(`Thumbnail unavailable for ${game.title}: ${image.src}`);
@@ -91,9 +92,7 @@ function createCard(game) {
     game.minPlayers : `${game.minPlayers}\u2013${game.maxPlayers}`;
   card.querySelector(".game-players").textContent = `${players} ${players === 1 ? "player" : "players"}`;
   card.querySelector(".game-time").textContent = `${game.playTime} min`;
-  const weight = card.querySelector(".game-weight");
-  weight.textContent = game.complexity;
-  weight.dataset.complexity = game.complexity;
+  card.querySelector(".game-weight").textContent = game.complexity;
   card.querySelector(".game-mechanic").textContent = game.coreMechanics[0];
   if (game === pickedGame) {
     card.classList.add("is-picked");
