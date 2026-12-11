@@ -26,7 +26,7 @@ Setup and cleanup values are planning estimates based on the games' setup instru
 
 ## Artwork
 
-All 14 games use original, text-free illustrations in forest green. Tile backgrounds match the complexity chips: pale green for Light and light gold for Medium. Game names appear on the cards, not in the artwork. See the [four new tiles](./review/index.html) for a closer look.
+All 14 games use original, text-free illustrations in forest green. The artwork panels use a softer tint of the tile and chip colors: pale green for Light and light gold for Medium. Game names appear on the cards, not in the artwork. See the [four new tiles](./review/index.html) for a closer look.
 
 ## Publish
 
