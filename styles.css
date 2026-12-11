@@ -395,6 +395,10 @@ select:focus-visible {
 }
 
 .game-tags .game-weight { background: #e7efe4; color: #2e5542; }
+.game-tags .game-weight[data-complexity="Medium"] {
+  background: color-mix(in srgb, var(--gold) 42%, var(--surface));
+  color: #62471f;
+}
 
 @media (max-width: 850px) {
   .game-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
