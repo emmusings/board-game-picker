@@ -394,7 +394,7 @@ select:focus-visible {
 .game-tags span {
   padding: 3px 7px;
   border-radius: 5px;
-  background: #f0efe7;
+  background: #ddd;
   color: #45564d;
   font-size: .72rem;
   font-weight: 600;
