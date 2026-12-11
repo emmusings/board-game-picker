@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Four New Tiles | Board Game Picker</title>
-    <link rel="stylesheet" href="../styles.css?rev=gold-palette">
+    <link rel="stylesheet" href="../styles.css?rev=complexity-tiles">
     <style>
       main { padding-block: 32px; }
       a { color: var(--forest); }
@@ -13,10 +13,21 @@
       .game-info h2 { font-size: 1.05rem; margin: 0; }
     </style>
     <script type="module">
-      import { createGameTile, gameTiles } from "../game-tiles.js?rev=gold-palette";
+      import { createGameTile } from "../game-tiles.js?rev=complexity-tiles";
 
-      for (const card of document.querySelectorAll(".game-card")) {
-        card.querySelector("img").src = createGameTile(gameTiles.get(card.querySelector("h2").textContent));
+      try {
+        const response = await fetch("../games.json", { cache: "no-cache" });
+        if (!response.ok) throw new Error(`games.json returned HTTP ${response.status}`);
+        const games = new Map((await response.json()).map(game => [game.title, game]));
+        for (const card of document.querySelectorAll(".game-card")) {
+          const title = card.querySelector("h2").textContent;
+          const game = games.get(title);
+          if (!game) throw new Error(`Missing catalog entry for ${title}`);
+          card.querySelector("img").src = createGameTile(game);
+        }
+      } catch (error) {
+        console.error("Could not load the review tiles:", error);
+        document.querySelector("#review-error").hidden = false;
       }
     </script>
   </head>
@@ -25,6 +36,7 @@
       <a href="../">Back to Board Game Picker</a>
       <h1>Four new game tiles</h1>
       <p>Original illustrations only. The game name stays on the card, not in the artwork.</p>
+      <p class="notice" id="review-error" role="status" hidden>Could not load the game tiles. Reload to try again.</p>
       <ul class="game-grid">
         <li class="game-card">
           <div class="game-cover"><img alt="Castle with a flag"></div>
